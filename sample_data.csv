@@ -1,0 +1,43 @@
+Date,Category,Type,Amount,Notes,Month
+2025-01-01,Housing,Expense,1200,Rent,2025-01
+2025-01-03,Food & Groceries,Expense,150,Groceries,2025-01
+2025-01-05,Transport,Expense,40,Uber,2025-01
+2025-01-10,Utilities & Bills,Expense,60,Electricity,2025-01
+2025-01-12,Entertainment,Expense,30,Movie,2025-01
+2025-01-15,Healthcare,Expense,25,Pharmacy,2025-01
+2025-01-20,Savings/Investments,Income,200,Auto transfer to savings,2025-01
+2025-01-25,Miscellaneous,Expense,45,Stationery,2025-01
+2025-01-28,Food & Groceries,Expense,80,Dining out,2025-01
+2025-02-01,Housing,Expense,1200,Rent,2025-02
+2025-02-02,Food & Groceries,Expense,160,Groceries,2025-02
+2025-02-05,Transport,Expense,50,Train,2025-02
+2025-02-10,Utilities & Bills,Expense,55,Water,2025-02
+2025-02-14,Entertainment,Expense,120,Concert,2025-02
+2025-02-20,Savings/Investments,Income,200,Auto transfer to savings,2025-02
+2025-02-22,Miscellaneous,Expense,30,Gift,2025-02
+2025-03-01,Housing,Expense,1200,Rent,2025-03
+2025-03-03,Food & Groceries,Expense,140,Groceries,2025-03
+2025-03-06,Transport,Expense,35,Taxi,2025-03
+2025-03-10,Utilities & Bills,Expense,65,Internet,2025-03
+2025-03-12,Entertainment,Expense,20,Streaming,2025-03
+2025-03-15,Healthcare,Expense,50,Doctor,2025-03
+2025-03-20,Savings/Investments,Income,200,Auto transfer to savings,2025-03
+2025-03-22,Miscellaneous,Expense,25,Office snack,2025-03
+2025-04-01,Housing,Expense,1200,Rent,2025-04
+2025-04-03,Food & Groceries,Expense,130,Groceries,2025-04
+2025-04-05,Transport,Expense,45,Taxi,2025-04
+2025-04-10,Utilities & Bills,Expense,70,Electricity,2025-04
+2025-04-12,Entertainment,Expense,40,Restaurant,2025-04
+2025-04-20,Savings/Investments,Income,200,Auto transfer to savings,2025-04
+2025-05-01,Housing,Expense,1200,Rent,2025-05
+2025-05-03,Food & Groceries,Expense,155,Groceries,2025-05
+2025-05-05,Transport,Expense,50,Train,2025-05
+2025-05-10,Utilities & Bills,Expense,60,Gas,2025-05
+2025-05-12,Entertainment,Expense,25,Movie,2025-05
+2025-05-20,Savings/Investments,Income,200,Auto transfer to savings,2025-05
+2025-06-01,Housing,Expense,1200,Rent,2025-06
+2025-06-03,Food & Groceries,Expense,145,Groceries,2025-06
+2025-06-05,Transport,Expense,30,Bus,2025-06
+2025-06-10,Utilities & Bills,Expense,65,Internet,2025-06
+2025-06-12,Entertainment,Expense,50,Concert,2025-06
+2025-06-20,Savings/Investments,Income,200,Auto transfer to savings,2025-06
